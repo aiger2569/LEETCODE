@@ -1,10 +1,15 @@
 class Solution:
     def findLHS(self, nums: list[int]) -> int:
+        n=len(nums)
         res=0
-        f=defaultdict(int)
-        for num in nums:
-            f[num]+=1
-        for num in f:
-            if num+1 in f:
-                res=max(res, f[num]+f[num+1])
+        nums.sort()
+        l,r=0,1
+        while r<n:
+            d=nums[r]-nums[l]
+            if d==1:
+                res=max(res,r-l+1)
+            if d<=1:
+                r+=1
+            if d>1:
+                l+=1
         return res
