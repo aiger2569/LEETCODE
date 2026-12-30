@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/aiger2569/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aiger2569/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/aiger2569/LEETCODE/tree/master/1882-process-tasks-using-servers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aiger2569/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aiger2569/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/aiger2569/LEETCODE/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2747-count-zero-request-servers](https://github.com/aiger2569/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/aiger2569/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/aiger2569/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aiger2569/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aiger2569/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aiger2569/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2747-count-zero-request-servers](https://github.com/aiger2569/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aiger2569/LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0482-license-key-formatting](https://github.com/aiger2569/LEETCODE/tree/master/0482-license-key-formatting) |
 | [0541-reverse-string-ii](https://github.com/aiger2569/LEETCODE/tree/master/0541-reverse-string-ii) |
 | [0940-distinct-subsequences-ii](https://github.com/aiger2569/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aiger2569/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aiger2569/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aiger2569/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aiger2569/LEETCODE/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/aiger2569/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/aiger2569/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aiger2569/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quickselect
 |  |
 | ------- |
