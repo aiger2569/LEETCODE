@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aiger2569/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/aiger2569/LEETCODE/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/aiger2569/LEETCODE/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/aiger2569/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aiger2569/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aiger2569/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -308,4 +309,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/aiger2569/LEETCODE/tree/master/0175-combine-two-tables) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aiger2569/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
